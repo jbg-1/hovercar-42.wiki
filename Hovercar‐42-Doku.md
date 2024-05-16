@@ -1,15 +1,15 @@
-## Rahmenbedingungen
+### Rahmenbedingungen
 * Nur Singleplayer/Multiplayer, keine CPU
 * 3 Runden
 * 20 Checkpoints (Hitboxen) auf der Map verteilt
 * Müssen in bestimmter Reihenfolge aktiviert werden um als Runde zu zählen
 
-## Steuerung
+### Steuerung
 * Kart beschleunigt automatisch bis max. Geschwindigkeit
 * Lenken durch Rotation (verlangsamt das Kart)
 * (Bremsen/Items auslösen als experimentelle Option)
 
-## Map Features
+### Map Features
 * Speedbooster (höher als reguläre max. Geschwindigkeit)
 * Sprünge/Shortcuts (beachten, dass trotzdem CPs getriggered werden)
 * Von der Map fallen -> zum letzten CP zurücksetzen
@@ -20,7 +20,7 @@
 * Sprungfelder (wie Sprung-Pilze in Mario Kart)
 * Gravitation ändern (Looping, an Wänden fahren, an Decke fahren, etc.)
 
-## Items
+### Items
 * werden nach Einsammeln automatisch ausgelöst
 
 
