@@ -1,4 +1,4 @@
-## # Rahmenbedingungen
+## Rahmenbedingungen
 * Nur Singleplayer/Multiplayer, keine CPU
 * 3 Runden
 * 20 Checkpoints (Hitboxen) auf der Map verteilt
