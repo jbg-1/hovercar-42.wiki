@@ -41,7 +41,7 @@ Technische Umsetzung: Muss noch verschoben werden
 ### Items
 Sind auf der Strecke auffindbar und können vom Spieler eingesetzt werden um das Rennen zu beeinflussen.
 * Plätze tauschen: 
-Mechanic: 2 Gegenspieler tauschen ihre Würel. Die Karts sind noch an der gleichen Stelle, jedoch müssen sie von einem anderen Cube gesteuert werden.
+Mechanic: 2 zufällige Spieler tauschen ihre Würel. Die Karts sind noch an der gleichen Stelle, jedoch müssen sie von einem anderen Cube gesteuert werden.
 Anzeige: PopUp für die Spieler die getauscht wurden.
 
 * Einfrieren:
