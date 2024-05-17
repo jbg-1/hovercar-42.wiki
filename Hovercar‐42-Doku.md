@@ -1,6 +1,14 @@
 ## Ziel des Spiels
 In einem Wettrennen mit Hoverkarts gegen andere Spieler gewinnen. Gewonnen hat wer als erstes das Ziel erreicht.
 
+## Scenen
+* Das Rennen
+* Level Auswahl
+* 
+
+## Einstellungsmöglichkeiten
+** Geschwindigkeiten (Leicht Mittel Schwer)
+
 ### Das Rennen
 * bis zu 9 Spieler
 * 3 Runden
@@ -15,6 +23,11 @@ Technische Umsetzung: Muss noch verschoben werden
 * Bremsen durch impulsartiges nach hintenziehen des Cubes
 * Einsetzen von Items durch impulsartiges nach vorne Schieben des Cubes
 
+### Spiel Overlay
+* Anzeige der aktuellen Platzierung des Spielers
+* Map????????
+* Aktuelles Item
+
 ### Map Features
 * Speedbooster (plötzliches schnelles Beschleunigen)
 * Sprünge/Shortcuts 
@@ -27,7 +40,4 @@ Technische Umsetzung: Muss noch verschoben werden
 * Gravitation ändern (Looping, an Wänden fahren, an Decke fahren, etc.)
 
 ### Items
-* werden nach Einsammeln automatisch ausgelöst
-
-
-
+Sind auf der Strecke auffindbar und können vom Spieler eingesetzt werden um das Rennen zu beeinflussen.
