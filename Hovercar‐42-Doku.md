@@ -3,11 +3,8 @@ In einem Wettrennen mit Hoverkarts gegen andere Spieler gewinnen. Gewonnen hat w
 
 ## Scenen
 * Das Rennen
-* Level Auswahl
-* 
-
-## Einstellungsmöglichkeiten
-** Geschwindigkeiten (Leicht Mittel Schwer)
+* Level Auswahl (Web App)
+* Einstellungsmöglichkeiten (Geschwindigkeiten (Leicht Mittel Schwer))
 
 ### Das Rennen
 * bis zu 9 Spieler
@@ -20,13 +17,15 @@ Technische Umsetzung: Muss noch verschoben werden
 ### Steuerung
 * Durch Rotieren der Cubes kann das Kart gelenkt werden. (Verlangsamt das Kart)
 * Kart beschleunigt automatisch bis max. Geschwindigkeit
-* Bremsen durch impulsartiges nach hintenziehen des Cubes
-* Einsetzen von Items durch impulsartiges nach vorne Schieben des Cubes
+* Bremsen durch impulsartiges nach hintenziehen des Cubes (ausprobieren)
+* Einsetzen von Items durch impulsartiges nach vorne Schieben des Cubes (ausprobieren)
 
 ### Spiel Overlay
 * Anzeige der aktuellen Platzierung des Spielers
-* Map????????
+* Geschwindigkeit
+* Map
 * Aktuelles Item
+* Aktuelle Runde
 
 ### Map Features
 * Speedbooster (plötzliches schnelles Beschleunigen)
@@ -41,3 +40,9 @@ Technische Umsetzung: Muss noch verschoben werden
 
 ### Items
 Sind auf der Strecke auffindbar und können vom Spieler eingesetzt werden um das Rennen zu beeinflussen.
+* Plätze tauschen: 
+Mechanic: 2 Gegenspieler tauschen ihre Würel. Die Karts sind noch an der gleichen Stelle, jedoch müssen sie von einem anderen Cube gesteuert werden.
+Anzeige: PopUp für die Spieler die getauscht wurden.
+
+* Einfrieren:
+Mechanic: 
