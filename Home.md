@@ -1,6 +1,6 @@
 Welcome to the hovercar-42 wiki!
 
-* Probleme:
+### Probleme:
 * Durch das Aufräumen ist die Netzwerklogik kaputt
  * playerInformation wird nicht mit den Clients geteilt (wenn es funktioniert sollten auch die Farben übergeben werden)
  * CheckpointLogic wird zw. den Clients geshared
