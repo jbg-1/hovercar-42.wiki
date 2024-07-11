@@ -44,4 +44,7 @@ Mechanic: 2 zufällige Spieler tauschen ihre Würel. Die Karts sind noch an der 
 Anzeige: PopUp für die Spieler die getauscht wurden.
 
 * Einfrieren:
-Mechanic: 
+Mechanic:
+
+## Design
+Die Designs die in Hovercar42 verwendet werden sind zum größtenteil selbst erstellt. Inspirationen für Streckendesign, Itemdesign und Kartdesign stammen aus bekannten Sci-Fi Filmen oder Videospielen wie Mario Kart. Erstellt wurden die Objekte mittels Blender. Der Umgang mit Blender war bereits bei einigen Vorhanden, bei einigen musste durch Hilfestellung und Recherche nachgeholfen werden. Die Strecke ist eine Eigenkreation die im Team zusammen ausgedacht und auch skizziert wurde, dabei wurden auch die Features und Besonderheiten der Strecke zusammen ausgearbeitet und festgehalten. Die Ideen für die Items stammen aus Mario Kart und wurden natürlich für das individuelle Sci-Fi Setting angepasst, entsprechend wurden die Items auch nach diesem Vorbild entworfen. 
