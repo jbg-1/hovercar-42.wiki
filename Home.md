@@ -1,20 +1,20 @@
 Welcome to the hovercar-42 wiki!
 
 ### ToDos:
-[ ] Tunnel Gravity implementieren
-[ ] Camera im Looping mitdrehen?
-[ ] Items fertig implementieren
-[ ] Items auf HUD mit Animation und erst nach Abschluss der Animation verwendbar
-[x] HUD Color basierend auf IDs
-[ ] TurnBackText wieder einbauen
-[ ] TimerText nach unten verschieben (überschneidet Lenkrad)
-[ ] Neues Lenkrad Img einbinden
-[ ] EndOfGameUI schön machen (Robin macht evtl. Models/Images)
-[ ] Ziellinie auf Minimap hervorheben
-[x] Bouncen von den Banden erhöhen (Fester Value + Velocity gering verrechnen?)
-[ ] Mehrere Deathbarriers einbauen
-[ ] Asteroiden Obstacle umsetzen
-[ ] Wenn man ganz viel Lust hat: Partikel...
+- [ ] Tunnel Gravity implementieren
+- [ ] Camera im Looping mitdrehen?
+- [ ] Items fertig implementieren
+- [ ] Items auf HUD mit Animation und erst nach Abschluss der Animation verwendbar
+- [x] HUD Color basierend auf IDs
+- [ ] TurnBackText wieder einbauen
+- [ ] TimerText nach unten verschieben (überschneidet Lenkrad)
+- [ ] Neues Lenkrad Img einbinden
+- [ ] EndOfGameUI schön machen (Robin macht evtl. Models/Images)
+- [ ] Ziellinie auf Minimap hervorheben
+- [x] Bouncen von den Banden erhöhen (Fester Value + Velocity gering verrechnen?)
+- [ ] Mehrere Deathbarriers einbauen
+- [ ] Asteroiden Obstacle umsetzen
+- [ ] Wenn man ganz viel Lust hat: Partikel...
 
 - WebApp mit MQTT 
   - Hostcube auswählen: Ip auslesen und mit MQTT an alle Cubes schicken und darüber Hosten (Host-Button Funktionalität wiederverwenden)
