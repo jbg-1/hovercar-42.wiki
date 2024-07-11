@@ -1,14 +1,12 @@
 ## Ziel des Spiels
-In einem Wettrennen mit Hoverkarts gegen andere Spieler gewinnen. Gewonnen hat wer als erstes das Ziel erreicht.
+Das Ziel von Hovercar 42 ist es ein Wettrennen zu gewinnen. Dabei tritt man gegen mehrere Mitspieler:innen auf einer Rennstrecke gegeneinander an. Wer als erstes mit seinem Hovercar durch das Ziel fährt, gewinnt das Rennen.
 
 ## Scenen
-* Das Rennen
-* Level Auswahl (Web App)
-* Einstellungsmöglichkeiten (Geschwindigkeiten (Leicht Mittel Schwer))
+Die wichtigste Szene in Hovercar ist wohl die Rennansicht, hier sieht man sein Hovercar aus einer dritten Personen Perspektive, eine Karte der Rennstrecke und im Verlauf des Spiels, den Abschnitt der Strecke auf der man sich befindet.
+Über eine Web-Applikation kann Hovercar42 gestartet werden. Auf dieser Web-Applikation können auch Einstellungen bezüglich des Spiels vorgenommen werden, wie zum Beispiel die Geschwindigkeit des Spiels.
 
 ### Das Rennen
-* bis zu 9 Spieler
-* 3 Runden
+Hovercar42 bietet die Möglichkeit spannende Wettrennen gegen andere Mitspieler:innen zu führen. Bis zu neun Spieler:innen können gegeneinander auf einer Rennstrecke antreten und ihr können unter Beweis stellen. Dabei treten sie in drei Runden gegeneinander an.
 
 Technische Umsetzung: Muss noch verschoben werden
 * bestimmte Anzahl an Checkpoints (Hitboxen) auf der Map verteilt
