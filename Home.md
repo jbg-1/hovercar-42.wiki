@@ -13,6 +13,7 @@ Welcome to the hovercar-42 wiki!
 * Ziellinie auf Minimap hervorheben
 * Bouncen von den Banden erhöhen (Fester Value + Velocity gering verrechnen?)
 * Mehrere Deathbarriers einbauen
+* Asteroiden Obstacle umsetzen
 * Wenn man ganz viel Lust hat: Partikel...
 
 - WebApp mit MQTT 
