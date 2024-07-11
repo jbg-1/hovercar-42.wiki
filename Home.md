@@ -12,7 +12,7 @@ Welcome to the hovercar-42 wiki!
 - [ ] EndOfGameUI schön machen (Robin macht evtl. Models/Images)
 - [ ] Ziellinie auf Minimap hervorheben
 - [x] Bouncen von den Banden erhöhen (Fester Value + Velocity gering verrechnen?)
-- [ ] Mehrere Deathbarriers einbauen
+- [x] Mehrere Deathbarriers einbauen
 - [ ] Asteroiden Obstacle umsetzen
 - [ ] Wenn man ganz viel Lust hat: Partikel...
 
