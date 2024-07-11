@@ -1,3 +1,5 @@
+## Aufgabenstellung
+Die Aufgabenstellung hat vorgegeben, dass eine Anwednung für die bereits vorhandene Hardware des Cubes entwickelt werden sollte. Die Cubes sind mehrere auf Beinhöhe-Große Würfel mit einem 1:1 Bildschirm, die man mittels Bewegungsinteraktion wie schieben oder rotieren bedienen kann. Wünschenswert war eine Interaktive Anwendung wie zum Beispiel ein Videospiel, welches man am besten mit mehreren Spieler:innen zusammen spielen kann, da der Cube nicht ausschließlich, aber gerne von jüngeren Menschen verwendet wird. Um passende Ideen zu finden, wurde eine lange Ideenfindungssession durchgeführt, wo man auch auf die Stärke des Cubes eingehen sollte. Am Ende zwei Ideen ausgewählt, ein kooperatives Segelspiel und ein kompetetives Rennspiel. Unsere Gruppe hat sich daraufhin zusammengefunden, dass kompetetive Rennenspiel zu entwickeln, welches fortan "Hovercar42" getauft wurde.
 ## Ziel des Spiels
 Das Ziel von Hovercar 42 ist es ein Wettrennen zu gewinnen. Dabei tritt man gegen mehrere Mitspieler:innen auf einer Rennstrecke gegeneinander an. Wer als erstes mit seinem Hovercar durch das Ziel fährt, gewinnt das Rennen.
 
