@@ -13,12 +13,13 @@ Technische Umsetzung: Muss noch verschoben werden
 * Müssen in bestimmter Reihenfolge aktiviert werden um als Runde zu zählen
 
 ### Steuerung
-* Durch Rotieren der Cubes kann das Kart gelenkt werden. (Verlangsamt das Kart)
-* Kart beschleunigt automatisch bis max. Geschwindigkeit
-* Bremsen durch impulsartiges nach hintenziehen des Cubes (ausprobieren)
+Der Cube, mit dem das Hovercar in Hovercar42 gesteuert wird, ermöglicht es mittels verschiedener Bewegungen, Aktionen auszuführen:
+* Durch das Rotieren des Cubes kann das Kart gelenkt werden, dieses verlangsamt jedoch das Kart, also sollte dies nur bei Kurven oder Kurskorrektur getan werden.
+* Das Kart beschleunigt automatisch, dass heißt die Spieler:in muss den Cube dafür nicht bewegen. Die Beschleunigung findet bis zur Maximalgeschwindigkeit des Hovercars statt.
 * Einsetzen von Items durch impulsartiges nach vorne Schieben des Cubes (ausprobieren)
 
 ### Spiel Overlay
+Hovercar42 besitzt ein Overlay mit folgenden Informationen:
 * Anzeige der aktuellen Platzierung des Spielers
 * Geschwindigkeit
 * Map
