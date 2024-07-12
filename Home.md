@@ -10,7 +10,7 @@ Welcome to the hovercar-42 wiki!
 - [ ] TimerText nach unten verschieben (überschneidet Lenkrad)
 - [ ] Neues Lenkrad Img einbinden
 - [ ] EndOfGameUI schön machen (Robin macht evtl. Models/Images)
-- [ ] Ziellinie auf Minimap hervorheben
+- [x] Ziellinie auf Minimap hervorheben
 - [x] Bouncen von den Banden erhöhen (Fester Value + Velocity gering verrechnen?)
 - [x] Mehrere Deathbarriers einbauen
 - [ ] Asteroiden Obstacle umsetzen
