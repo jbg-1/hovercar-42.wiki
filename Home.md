@@ -1,8 +1,8 @@
 Welcome to the hovercar-42 wiki!
 
 ### ToDos:
-- [ ] Tunnel Gravity implementieren
-- [ ] Camera im Looping mitdrehen?
+- [x] Tunnel Gravity implementieren
+- [x] Camera im Looping mitdrehen?
 - [ ] Items fertig implementieren
 - [ ] Items auf HUD mit Animation und erst nach Abschluss der Animation verwendbar
 - [x] HUD Color basierend auf IDs
@@ -14,7 +14,7 @@ Welcome to the hovercar-42 wiki!
 - [x] Bouncen von den Banden erhöhen (Fester Value + Velocity gering verrechnen?)
 - [x] Mehrere Deathbarriers einbauen
 - [ ] Asteroiden Obstacle umsetzen
-- [ ] Wenn man ganz viel Lust hat: Partikel...
+- [x] Wenn man ganz viel Lust hat: Partikel...
 
 - WebApp mit MQTT 
   - Hostcube auswählen: Ip auslesen und mit MQTT an alle Cubes schicken und darüber Hosten (Host-Button Funktionalität wiederverwenden)
